@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佳微影像 | GN6500 晶圓智能相機</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;500;700;900&family=Noto+Sans+TC:wght@100;300;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-wafer-box">
+            <svg class="wafer-svg" viewBox="0 0 100 100">
+                <path d="M 50,5 A 45,45 0 1,1 42,6.5 L 42,12 A 45,45 0 0,0 50,5 Z" class="wafer-outline" stroke-dasharray="300" stroke-dashoffset="300" />
+                <g class="wafer-dies" opacity="0.3">
+                    <line x1="20" y1="20" x2="20" y2="80" /><line x1="35" y1="10" x2="35" y2="90" /><line x1="50" y1="5" x2="50" y2="95" /><line x1="65" y1="10" x2="65" y2="90" />
+                    <line x1="80" y1="20" x2="80" y2="80" /><line x1="10" y1="35" x2="90" y2="35" /><line x1="5" y1="50" x2="95" y2="50" /><line x1="10" y1="65" x2="90" y2="65" />
+                </g>
+            </svg>
+        </div>
+        <div class="loader-percent" id="loaderPercent">00%</div>
+    </div>
+
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-follower" id="follower"></div>
+    <div class="global-grid"></div>
+
+    <header class="main-header" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="https://www.microvision.com.tw/">
+                    <img src="https://images.benchmarkemail.com/client1481486/image18710993.png" alt="MicroVision">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#section-evolution">技術核心</a></li>
+                    <li><a href="#section-capabilities">實戰效能</a></li>
+                    <li><a href="https://www.microvision.com.tw/contact" target="_blank">聯絡專家</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="hero-section">
+                <div class="hero-bg" id="heroBg"></div>
+                <div class="hero-overlay"></div>
+                <div class="scan-pulse"></div>
+                <div class="hero-content">
+                    <h1 id="heroTitle">
+                        <span><i>GN6500</i></span>
+                        <span><i>晶圓智能相機</i></span>
+                    </h1>
+                </div>
+            </section>
+
+            <section class="evolution-narrative" id="section-evolution">
+                <div class="evo-container">
+                    <div class="evo-intro-text reveal">
+                        <h2>是晶圓讀取器，<br>更是<strong>自帶腦袋的微型AOI</strong></h2>
+                    </div>
+
+                    <div class="evo-comparison-flow">
+                        <div class="evo-scanner" id="evoScanner"></div>
+
+                        <div class="evo-block reveal">
+                            <div class="past">
+                                <span class="past-label">傳統方案的隱形成本：</span>
+                                <p>傳統晶圓檢測需整合「晶圓讀取器、工業相機、光源、工業電腦與影像辨識軟體」才能完成運作。但這不僅佔用寶貴安裝空間，更推高了系統維護成本與複雜度。</p>
+                            </div>
+                            <div class="future">
+                                <span class="future-label">GN6500 的一體化革命：</span>
+                                <p>GN6500晶圓智能相機，內建全套AOI檢測系統與AI深度學習，從Notch對位、瑕疵檢到讀碼，所有功能一步到位。體積減半，能力翻倍，讓您的檢測流程進入「極簡、極智」的新時代。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="horizontal-section" id="horizontal">
+                <div class="horizontal-wrapper">
+                    <div class="page">
+                        <div class="bg-text">INTEGRATION</div>
+                        <div class="page-content">
+                            <div class="page-text">
+                                <span>EVOLUTION 01</span>
+                                <h2>不挑晶圓 什麼都能讀</h2>
+                                <p>內建AI深度學習模型，專治半透明、汙損或特殊製程晶圓。M12/T7/SEMI等全字體支援，辨識率穩定維持在99.9%以上。</p>
+                            </div>
+                            <div class="page-image"><img src="https://images.benchmarkemail.com/client1481486/image18717114.jpg" alt="Integration"></div>
+                        </div>
+                    </div>
+                    <div class="page">
+                        <div class="bg-text">INTELLIGENCE</div>
+                        <div class="page-content">
+                            <div class="page-text">
+                                <span>EVOLUTION 02</span>
+                                <h2>超強整合 一機抵多機</h2>
+                                <p>打破傳統晶圓讀取器功能單一限制，單台設備整合Notch定位、瑕疵檢與讀碼等，大幅節省硬體建置成本。</p>
+                            </div>
+                            <div class="page-image"><img src="https://images.benchmarkemail.com/client1481486/image18739670.jpg" alt="Intelligence"></div>
+                        </div>
+                    </div>
+                    <div class="page">
+                        <div class="bg-text">COMPACT</div>
+                        <div class="page-content">
+                            <div class="page-text">
+                                <span>EVOLUTION 03</span>
+                                <h2>極致微縮 體積優化</h2>
+                                <p>機身尺寸僅127x69x49mm。機身較前代縮小50%以上，內建三面安裝孔位，完美適配各種極窄生產環境。</p>
+                            </div>
+                            <div class="page-image"><img src="https://images.benchmarkemail.com/client1481486/image18717113.jpg" alt="Compact"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="peak-section">
+                <div class="peak-header reveal">
+                    <h2>效能巔峰</h2>
+                    <span class="peak-subtitle">PRECISION SPECS</span>
+                </div>
+                <div class="peak-list">
+                    <div class="peak-row reveal">
+                        <div class="row-num">01 / DEPLOY</div>
+                        <h4>秒級佈署</h4>
+                        <div class="row-desc">流程引導式軟體，一鍵完成自動對焦與光源輪訓，大幅提升設備稼動率。</div>
+                    </div>
+                    <div class="peak-row reveal">
+                        <div class="row-num">02 / CAPACITY</div>
+                        <h4>巔峰產能</h4>
+                        <div class="row-desc">專為半導體產線設計，每小時處理量高達36,000片。兼容多尺寸晶圓辨識。</div>
+                    </div>
+                    <div class="peak-row reveal">
+                        <div class="row-num">03 / COMPATIBLE</div>
+                        <h4>全能相容</h4>
+                        <div class="row-desc">支援紅、藍、綠、紅外光切換。針對金屬層或塗膠晶圓，提供最優成像品質。</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="capabilities-section" id="section-capabilities">
+                <div class="cap-header reveal">
+                    <h2>實戰真本事</h2>
+                </div>
+
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18718653.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>01 / OPTICAL</span>
+                        <h5>智能光源切換</h5>
+                        <p>針對不同製程材質切換最佳光源顏色，精準提升影像成像品質與對比度。</p>
+                    </div>
+                </div>
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18718650.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>02 / SEMI OCR</span>
+                        <h5>SEMI標準OCR</h5>
+                        <p>內建M12、M13、M1.5、T7等多種字體庫，即裝即用，無需耗時重新訓練。</p>
+                    </div>
+                </div>
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18718651.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>03 / ILLUMINATION</span>
+                        <h5>照明策略</h5>
+                        <p>透過18路獨立光源組合成明與暗視場，完美兼容透明、覆膜及髒污等多種製程晶圓。</p>
+                    </div>
+                </div>
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18718655.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>04 / DECODING</span>
+                        <h5>高精度解碼</h5>
+                        <p>支援T7 Data Matrix與QR Code。整合解碼與OCR比對機制確保數據準確性。</p>
+                    </div>
+                </div>
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18721368.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>05 / NOTCH</span>
+                        <h5>NOTCH 對位</h5>
+                        <p>高效識別晶圓Notch位置，輸出中心座標與角度資訊，輔助手臂補償實現精準對位。</p>
+                    </div>
+                </div>
+                <div class="cap-gallery-item">
+                    <div class="cap-gallery-img"><img src="https://images.benchmarkemail.com/client1481486/image18721365.jpg"></div>
+                    <div class="cap-gallery-text">
+                        <span>06 / DEFECTS</span>
+                        <h5>邊緣缺陷檢測</h5>
+                        <p>即時判定崩角、裂痕與受損狀況，直接在工位攔截瑕疵片，確保每一片晶圓符合出廠標準。</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <p>© 2026 Microvision Inc. All Rights Reserved.</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
